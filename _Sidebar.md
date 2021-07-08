@@ -4,7 +4,7 @@
     <summary>
         Components
     </summary>
-    <a href="/WorkoutView">WorkoutView</a>
+    <a href="ratgen/VueWorkoutList/wiki/WorkoutView">WorkoutView</a>
 
 </details>
 
