@@ -4,7 +4,7 @@
     <summary>
         Components
     </summary>
-    [WorkoutView](WorkoutView)
+    <a href="/WorkoutView">WorkoutView</a>
 
 </details>
 
