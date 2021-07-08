@@ -1,8 +1,13 @@
 [Frontpage](Frontpage)
 ## Frontend
-<summary>
-[WorkoutView](WorkoutView)
-</summary>
+<details>
+    <summary>
+        Components
+    </summary>
+    [WorkoutView](WorkoutView)
+
+</details>
+
 
 
 
