@@ -1,1 +1,1 @@
-[WorkoutView](WorkoutView.md)
+[WorkoutView](WorkoutView)
