@@ -1,1 +1,1 @@
-[WorkoutView](frontend/components/WorkoutView.md)
+[WorkoutView](WorkoutView.md)
